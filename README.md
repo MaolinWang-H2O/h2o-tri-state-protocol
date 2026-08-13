@@ -17,13 +17,13 @@ H₂O 在本体系中绝非化学符号的比喻，而是严密的价值观建�
 | :--- | :--- | :--- |
 | **H₂ (two hydrogen atoms)** | **Heart · Love & Responsibility** | The lightest and most abundant element in the universe, symmetrically distributed. Represents love and responsibility as **the most ubiquitous, lightest, and bilaterally balanced** form of interaction. |
 | **O (one oxygen atom)** | **Origin · Authenticity & Gratitude** | Strong electronegativity (extremely high attraction). Represents authenticity and gratitude as the **strongest binder**, locking love and responsibility together so they do not drift into emptiness. |
-| **H₂O (complete molecule)** | **Indivisible Living Entity** | **Two parts Heart + one part Origin**. To拆解 (disassemble) is to lose its aqueous nature; just as without authenticity and love, rules and management degrade into cold calculation. |
+| **H₂O (complete molecule)** | **Indivisible Living Entity** | **Two parts Heart + one part Origin**. To disassemble is to lose its aqueous nature; just as without authenticity and love, rules and management degrade into cold calculation. |
 
 | 元素符号 | 对应内核 | 物理/化学特征与隐喻 |
 | :--- | :--- | :--- |
-| **H₂（两个氢原子）** | **Heart · 爱与责任** | 宇宙中最轻、最丰沛的元素，对称分布。代表爱与责任是**最无处不在、最轻量、双向平衡**的互动。 |
-| **O（一个氧原子）** | **Origin · 本源真诚与感恩** | 强电负性（极强吸引力）。代表真诚与感恩是**最强粘合剂**，将爱与责任紧紧锁住，不致游离空洞。 |
-| **H₂O（完整分子）** | **不可拆解的生命实体** | **两份 Heart + 一份 Origin**。拆开即失去水性；正如失去真诚与爱，规则与管理就会沦为冰冷的算计。 |
+| **H₂（两个氢原子）** | ** 爱与责任** | 宇宙中最轻、最丰沛的元素，对称分布。代表爱与责任是**最无处不在、最轻量、双向平衡**的互动。 |
+| **O（一个氧原子）** | ** 本源真诚与感恩** | 强电负性（极强吸引力）。代表真诚与感恩是**最强粘合剂**，将爱与责任紧紧锁住，不致游离空洞。 |
+| **H₂O（完整分子）** | ** 不可拆解的生命实体** | **两份 Heart + 一份 Origin**。拆开即失去水性；正如失去真诚与爱，规则与管理就会沦为冰冷的算计。 |
 
 ---
 
@@ -36,7 +36,7 @@ When external temperature and pressure shift, H₂O — while preserving its mol
 
 | Phase | Corresponding Force | Metaphor |
 | :--- | :--- | :--- |
-| **Solid (Ice)** | **Hardness, Non-Negotiable底线 & Risk Control** | Clear and solid — when facing chaos and risk, it sets boundaries, cools down the situation, and establishes non-negotiable constraints. |
+| **Solid (Ice)** | **Hardness, Non-Negotiable Boundaries & Risk Control** | Clear and solid — when facing chaos and risk, it sets boundaries, cools down the situation, and establishes non-negotiable constraints. |
 | **Liquid (Water)** | **Flow, Adhesion & Propulsion** | Flows with the terrain, nourishes silently — navigates obstacles in communication and collaboration, binding interests together. |
 | **Gas (Vapor)** | **Field, Vision & Cultural Influence** | Pervasive, ascending, and infectious — creates an invisible spiritual magnetic field at the cultural and belief level. |
 
@@ -71,14 +71,14 @@ When external temperature and pressure shift, H₂O — while preserving its mol
 | :--- | :--- | :--- |
 | **Axiom Layer** | This Document — Core Axiom | H₂O Molecular Formula + Three States + Bond Energy |
 | **Protocol Layer** | H₂O Logic Protocol | Action laws derived from H₂O: H (Harmonize) · GAP · O (Oversight) |
-| **Counter Layer** | Logic Concentration (9%–125%) | Flow velocity gauge derived from "liquid flow" |
+| **Counter Layer** | Logic Concentration  | Flow velocity gauge derived from "liquid flow" |
 | **Action Layer** | Find it. Fix it. Flow. | Intervention instruction set derived from the "three states" |
 
 | 层级 | 名称 | 对应 H₂O 原理 |
 | :--- | :--- | :--- |
 | **公理层** | 本文 — 核心公理 | H₂O 分子式 + 三态 + 键能 |
 | **协议层** | H₂O Logic Protocol | 由 H₂O 拆解出的行动法则：H（理顺）· 断点（GAP）· O（审计） |
-| **监控层** | Logic Concentration (9%–125%) | 由“液态流动”衍生的流速测量仪 |
+| **监控层** | Logic Concentration  | 由“液态流动”衍生的流速测量仪 |
 | **行动层** | Find it. Fix it. Flow. | 由“三态”衍生的介入指令集 |
 
 ---
