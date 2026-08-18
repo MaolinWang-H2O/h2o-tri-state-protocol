@@ -89,7 +89,7 @@ When external temperature and pressure shift, H₂O — while preserving its mol
 ## 6. Continue Reading / 继续阅读
 
 ## Next / 下一篇
-→ [**L2 Protocol**](https://github.com/MaolinWang-H2O/H2O-Logic-Protocol) — The six-dimension scoring model. / 六维度量模型与评分公式。
+→ [**L2 Protocol**](https://github.com/MaolinWang-H2O/H2O-Logic-Protocol) — Logic Protocol. / 逻辑协议。
 
 ---
 
