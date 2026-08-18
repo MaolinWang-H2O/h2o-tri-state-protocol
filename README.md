@@ -7,7 +7,7 @@
 ---
 
 > 📍 **H₂O Four-Layer Architecture** · L1 Axiom | Next: [L2 Protocol →](https://github.com/MaolinWang-H2O/H2O-Logic-Protocol)
-> 📍 **H₂O Four-Layer Architecture** · L1 公理 | Next: [L2 协议 →](https://github.com/MaolinWang-H2O/H2O-Logic-Protocol)
+> 📍 **H₂O 四层架构** · L1 公理 | 下一篇: [L2 协议 →](https://github.com/MaolinWang-H2O/H2O-Logic-Protocol)
 
 ## I. Molecular Decomposition: The Indivisible Minimum Unit of Life
 ## 一、分子式拆解：不可分割的生命最小单元
